@@ -1,0 +1,82 @@
+
+.odor-mean-chey-regular {
+  font-family: "Odor Mean Chey", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+h1{
+  text-align: center;
+  border-style: solid;
+  border-color:cornflowerblue; 
+  background-color:aliceblue;
+  border-color= azure;
+  color: blue;
+}
+h2{
+  text-align: left;
+  border-style: solid;
+  border-color:cornflowerblue; 
+  background-color:azure;
+  color: red;
+  font-family: "Odor Mean Chey", serif;
+  font-weight: 400;
+}
+
+h3{
+  text-align: left;
+  background-color:azure;
+  color:green;
+  font-family: "Odor Mean Chey", serif;
+  font-weight: 400;
+}
+h4{
+  text-align: left;
+  background-color:azure;
+  color:blue;
+  font-size: 16;
+  font-family: "Odor Mean Chey", serif;
+  font-weight: 400;
+}
+
+
+h5{
+  text-align: left;
+  background-color:azure;
+  color:green;
+  font-size: 20;
+  font-family: "Odor Mean Chey", serif;
+  font-weight: 400;
+}
+p{
+  text-align: justify;
+  border-style:border-style;
+  border-color:cornflowerblue; 
+  background-color:azure;
+  font-family: "Odor Mean Chey", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 18;
+}
+img{
+ width: 100%;
+height: auto;
+}
+
+
+
+
+.container {
+  background:greenyellow;
+  display: flex;
+  padding: 5px;
+  height: 200px;
+  align-items: flex-start;
+}
+
+.container-1 {
+  background:revert-layer;
+  display: flex;
+  padding: 5px;
+  height: 200px;
+  align-items: flex-start;
+}
